@@ -18,7 +18,7 @@ To run this project on a fresh machine:
    ```
 3. Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-*Live Demo URL:* [https://splitsmart.vercel.app](https://splitsmart.vercel.app)
+*Live Demo URL:* [https://splitsmart-ruby.vercel.app/](https://splitsmart-ruby.vercel.app/)
 
 ---
 

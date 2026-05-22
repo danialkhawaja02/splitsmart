@@ -1,4 +1,4 @@
-🔗 **Live Demo:** [https://splitsmart.vercel.app](https://splitsmart.vercel.app)
+🔗 **Live Demo:** [https://splitsmart-ruby.vercel.app](https://splitsmart-ruby.vercel.app/)
 ---
 
 ## ⚡ Quick Start (Single Command)
